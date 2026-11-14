@@ -39,7 +39,7 @@ Separate short-form video extraction pipeline and transcription guidance. Its co
 ---
 
 ## Keyword Generator
-**Repository:** [bewayo2/KeyWordGenerator](https://github.com/bewayo2/KeyWordGenerator) · **Status:** Streamlit app; public
+**Repository:** [bewayo2/KeyWordGenerator](https://github.com/bewayo2/KeyWordGenerator) · **Status:** Streamlit app; private
 
 Retrieves Google Ads keyword ideas and uses GPT-5.2 to categorize keywords and suggest SEO metadata. CSV export is documented.
 
@@ -57,7 +57,7 @@ Contains blog keyword/outline-generation scripts, legacy Streamlit functionality
 ---
 
 ## Training Mindmaps
-**Repository:** [bewayo2/Trainingmindmaps](https://github.com/bewayo2/Trainingmindmaps) · **Status:** Document conversion tool; public
+**Repository:** [bewayo2/Trainingmindmaps](https://github.com/bewayo2/Trainingmindmaps) · **Status:** Document conversion tool; private
 
 Builds Cytoscape-based interactive HTML mind maps from DOCX using an LLM.
 
@@ -84,7 +84,7 @@ Uses Claude and BHS writing guidance to produce a long-form article and an SEO-o
 ---
 
 ## SJH Content & Brand Creator
-**Repository:** [bewayo2/SJH-Content-Brand-Creator](https://github.com/bewayo2/SJH-Content-Brand-Creator) · **Status:** Reusable AI skill; public
+**Repository:** [bewayo2/SJH-Content-Brand-Creator](https://github.com/bewayo2/SJH-Content-Brand-Creator) · **Status:** Reusable AI skill; private
 
 Instructions, reference documents, playbooks and templates supporting St Jude Hospital brand-consistent communication. The skill requires approved source materials and human review; it does not itself grant hospital approval.
 

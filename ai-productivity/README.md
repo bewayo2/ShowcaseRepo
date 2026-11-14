@@ -21,7 +21,7 @@ Processes source documents into structured client-specific knowledge bases for d
 ---
 
 ## AI Hiring Tool
-**Repository:** [bewayo2/AIhiringtool](https://github.com/bewayo2/AIhiringtool) · **Status:** Local script; public
+**Repository:** [bewayo2/AIhiringtool](https://github.com/bewayo2/AIhiringtool) · **Status:** Local script; private
 
 Python resume-to-job comparison and scoring scripts. Hard-coded local example paths indicate a demonstration rather than a ready-to-deploy recruitment platform.
 
@@ -48,7 +48,7 @@ Research and contact-enrichment scripts with Exa discovery, Hunter enrichment, G
 ---
 
 ## Audio Transcription App
-**Repository:** [bewayo2/audiotransriptionapp](https://github.com/bewayo2/audiotransriptionapp) · **Status:** Small local tool; public
+**Repository:** [bewayo2/audiotransriptionapp](https://github.com/bewayo2/audiotransriptionapp) · **Status:** Small local tool; private
 
 Single-file audio transcription script.
 
@@ -57,7 +57,7 @@ Single-file audio transcription script.
 ---
 
 ## Ref Extractor
-**Repository:** [bewayo2/RefExtractor](https://github.com/bewayo2/RefExtractor) · **Status:** Browser tool; public
+**Repository:** [bewayo2/RefExtractor](https://github.com/bewayo2/RefExtractor) · **Status:** Browser tool; private
 
 Extracts citation data from academic identifiers or paper links. Also referenced under Data & Research.
 

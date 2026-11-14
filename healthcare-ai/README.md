@@ -12,7 +12,7 @@ Built for the Google Gemma 3n Impact Challenge. The Streamlit interface accepts 
 ---
 
 ## ScanAuditor
-**Repository:** [bewayo2/scanauditor](https://github.com/bewayo2/scanauditor) · **Status:** Active desktop QA tool; public
+**Repository:** [bewayo2/scanauditor](https://github.com/bewayo2/scanauditor) · **Status:** Active desktop QA tool; private
 
 Audits scanned medical-record PDFs page by page. Current defaults use local Ollama Qwen3 vision and text models. JavaScript rules check patient identifiers, dates, quality and complete page-processing coverage. Resumable folder audits, SQLite review workspace, and optional authorized OpenAI vision are documented. The tool cannot independently establish completeness against original paper records.
 
@@ -21,7 +21,7 @@ Audits scanned medical-record PDFs page by page. Current defaults use local Olla
 ---
 
 ## BHS Virtual Health Assistant
-**Repository:** [bewayo2/BHSVirtualHealthAssistant](https://github.com/bewayo2/BHSVirtualHealthAssistant) · **Status:** Prototype; public
+**Repository:** [bewayo2/BHSVirtualHealthAssistant](https://github.com/bewayo2/BHSVirtualHealthAssistant) · **Status:** Prototype; private
 
 FastAPI and web frontend proof of concept. The backend README calls the concept JAMCare and uses GPT-4o-mini for Jamaica-focused general health information and escalation guidance. It is not an independently approved medical advice service.
 
@@ -30,7 +30,7 @@ FastAPI and web frontend proof of concept. The backend README calls the concept 
 ---
 
 ## BHS Discharge Summary Generator
-**Repository:** [bewayo2/BHSDischargeSummaryGenerator](https://github.com/bewayo2/BHSDischargeSummaryGenerator) · **Status:** Prototype; public
+**Repository:** [bewayo2/BHSDischargeSummaryGenerator](https://github.com/bewayo2/BHSDischargeSummaryGenerator) · **Status:** Prototype; private
 
 An HTML interface and Express backend generate a draft summary from supplied clinical notes using an OpenAI chat endpoint. The source references an older GPT-4 preview model; compatibility and clinical quality need testing. A clinician must review outputs.
 
@@ -39,7 +39,7 @@ An HTML interface and Express backend generate a draft summary from supplied cli
 ---
 
 ## Sepsis Predictor
-**Repository:** [bewayo2/Sepsispredictor](https://github.com/bewayo2/Sepsispredictor) · **Status:** Research/educational demo; public
+**Repository:** [bewayo2/Sepsispredictor](https://github.com/bewayo2/Sepsispredictor) · **Status:** Research/educational demo; private
 
 A Streamlit dashboard and saved machine-learning model examine sepsis-related risk factors including lactate, temperature and mean arterial pressure. No prospective clinical validation or clinical deployment is established by the repository.
 

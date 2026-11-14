@@ -7,7 +7,7 @@ Visualisation and analysis tools for clinical and research data.
 ---
 
 ## AUROC Demo
-**Repo:** [bewayo2/AUROCdemo](https://github.com/bewayo2/AUROCdemo) · `JavaScript` · `Public`
+**Repo:** [bewayo2/AUROCdemo](https://github.com/bewayo2/AUROCdemo) · `JavaScript` · `Private`
 
 Interactive educational web tool demonstrating the effects of sensitivity on AUROC curves and temperature scaling on calibration curves — useful for understanding ML model evaluation in clinical contexts.
 
@@ -27,7 +27,7 @@ Interactive educational web tool demonstrating the effects of sensitivity on AUR
 ---
 
 ## BHS Flow Map Generator
-**Repo:** [bewayo2/BHSFlowMapGen](https://github.com/bewayo2/BHSFlowMapGen) · `HTML` · `Public`
+**Repo:** [bewayo2/BHSFlowMapGen](https://github.com/bewayo2/BHSFlowMapGen) · `HTML` · `Private`
 
 Web app that converts free-text process descriptions into rendered Graphviz diagrams using GPT-4. Built for BHS clinical and operations teams.
 
@@ -51,7 +51,7 @@ Web app that converts free-text process descriptions into rendered Graphviz diag
 ---
 
 ## Ref Extractor
-**Repo:** [bewayo2/RefExtractor](https://github.com/bewayo2/RefExtractor) · `HTML` · `Public`
+**Repo:** [bewayo2/RefExtractor](https://github.com/bewayo2/RefExtractor) · `HTML` · `Private`
 
 Browser-based tool for researchers to extract and format structured citation data from academic paper DOIs and URLs. Runs entirely client-side — no server required.
 
@@ -78,6 +78,6 @@ Literature-review support scripts for extracting source links, retrieving and co
 ---
 
 ## Data Analysis
-**Repo:** [bewayo2/Data-Analysis](https://github.com/bewayo2/Data-Analysis) · `Public`
+**Repo:** [bewayo2/Data-Analysis](https://github.com/bewayo2/Data-Analysis) · `Private`
 
 Collection of data analysis notebooks and scripts spanning clinical and operational datasets. Includes exploratory data analysis, visualisations, and research scripts.

@@ -1,6 +1,15 @@
 # Healthcare Operations Projects
 
-Tools for documentation, equipment workflows, record digitisation and inventory.
+Tools for institutional knowledge, quality governance, documentation, equipment workflows, record digitisation and inventory.
+
+## IRMA: Institutional Resource Management and Assistance
+**Repository:** [bewayo2/IRMA](https://github.com/bewayo2/IRMA) · **Status:** In development and unvalidated; private
+
+Self-hosted institutional knowledge platform initially intended for St. Jude Hospital in Saint Lucia. Its documented modules include IRMA Studio for controlled source processing and review, IRMA Insights for evaluation and Ask IRMA for source-cited information retrieval. A guarded administrator-controlled route for publishing preapproved documents exists in code. The 14 November 2026 Block 4 audit says integration and security work remains incomplete and unvalidated. Institutional acceptance or deployment has not been established.
+
+**Technology:** Python/FastAPI, React/TypeScript, PostgreSQL/pgvector, optional OpenAI integration
+
+---
 
 ## RoomManager / Procedure Manager
 **Repository:** [bewayo2/RoomManager](https://github.com/bewayo2/RoomManager) · **Status:** In development; private
@@ -30,7 +39,7 @@ React app with room equipment checklists, biomedical screens/reports, item searc
 ---
 
 ## SJH Swimlane Generator
-**Repository:** [bewayo2/SJHSwimlaneGenerator](https://github.com/bewayo2/SJHSwimlaneGenerator) · **Status:** Web tool; public
+**Repository:** [bewayo2/SJHSwimlaneGenerator](https://github.com/bewayo2/SJHSwimlaneGenerator) · **Status:** Web tool; private
 
 Browser-based generator for swimlane and process diagrams from workflow descriptions.
 
@@ -39,7 +48,7 @@ Browser-based generator for swimlane and process diagrams from workflow descript
 ---
 
 ## AI OCR Sorter
-**Repository:** [bewayo2/AIOCRSorter](https://github.com/bewayo2/AIOCRSorter) · **Status:** Processing script; public
+**Repository:** [bewayo2/AIOCRSorter](https://github.com/bewayo2/AIOCRSorter) · **Status:** Processing script; private
 
 Local PDF-processing pipeline that extracts hospital numbers, creates bookmarks, and splits and groups scanned pages by identifiers. Contains Qwen vision and document-processing dependencies; no general classifier validation is claimed.
 
@@ -75,7 +84,7 @@ Client/server organisational-chart project with a Prisma-backed server and PNG g
 ---
 
 ## Inventory Matching
-**Repository:** [bewayo2/Inventorymatching](https://github.com/bewayo2/Inventorymatching) · **Status:** Empty placeholder; public
+**Repository:** [bewayo2/Inventorymatching](https://github.com/bewayo2/Inventorymatching) · **Status:** Empty placeholder; private
 
 No files were found on the default branch. The repository cannot substantiate a working matching or reconciliation function.
 

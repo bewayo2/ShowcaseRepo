@@ -12,7 +12,7 @@ Fork of OpenEMR. EHR, appointments and billing functions are inherited from the 
 ---
 
 ## EMR Select
-**Repository:** [bewayo2/EMRSelect](https://github.com/bewayo2/EMRSelect) · **Status:** Decision-support web app; public
+**Repository:** [bewayo2/EMRSelect](https://github.com/bewayo2/EMRSelect) · **Status:** Decision-support web app; private
 
 Interactive web tool to help healthcare practices compare EMR options using structured evaluation criteria. It does not procure, deploy or certify an EMR.
 
