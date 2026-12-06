@@ -1,6 +1,15 @@
 # Healthcare Operations Projects
 
-Tools for institutional knowledge, quality governance, documentation, equipment workflows, record digitisation and inventory.
+Tools for patient scheduling, institutional knowledge, quality governance, documentation, equipment workflows, record digitisation and inventory.
+
+## Sunshine Dental Booking
+**Repository:** [bewayo2/SunshineDentalBooking](https://github.com/bewayo2/SunshineDentalBooking) · **Status:** Easy!Appointments adaptation; private; deployment acceptance not established
+
+Dental appointment scheduling and operational workflow work built on the open-source Easy!Appointments platform. Project documentation covers patient identity and family booking, guardian authorization, staff accounts, appointment changes, notification controls and recalls. Integrated acceptance instructions record successful isolated test runs with fictional data. Live production delivery, external-mail verification and compliance approval are separate acceptance steps.
+
+**Technology:** PHP, MySQL, JavaScript, Easy!Appointments, Docker/Playwright test environment
+
+---
 
 ## IRMA: Institutional Resource Management and Assistance
 **Repository:** [bewayo2/IRMA](https://github.com/bewayo2/IRMA) · **Status:** In development and unvalidated; private
@@ -92,4 +101,4 @@ No files were found on the default branch. The repository cannot substantiate a 
 
 ---
 
-*Source-checked 9 November 2026. Descriptions do not assert clinical validation, institutional adoption or production readiness unless separately evidenced.*
+*Most earlier projects reviewed 9 November 2026; Sunshine Dental Booking documentation reviewed 6 December 2026. Project descriptions do not assert clinical validation, institutional adoption or production readiness unless separately evidenced.*

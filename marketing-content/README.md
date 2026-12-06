@@ -2,6 +2,15 @@
 
 AI-assisted writing, video, SEO and institutional communication tooling.
 
+## Sunshine Dental Site
+**Repository:** [bewayo2/SunshineDentalSite](https://github.com/bewayo2/SunshineDentalSite) · **Status:** Website implementation in development; private
+
+Astro/TypeScript dental practice website with WordPress content management and Cloudflare Pages builds. Its documents cover service and patient-facing content, accessibility, search optimization, CMS synchronization and booking link integration. Documentation distinguishes local fixtures and proposed production conditions from verified live service operation.
+
+**Technology:** Astro, TypeScript, WordPress REST API, Cloudflare Pages
+
+---
+
 ## Media Content Generator
 **Repository:** [bewayo2/MediaContentGenerator](https://github.com/bewayo2/MediaContentGenerator) · **Status:** Pipeline code; private
 
@@ -93,4 +102,4 @@ Instructions, reference documents, playbooks and templates supporting St Jude Ho
 
 ---
 
-*Source-checked 9 November 2026. Source review does not constitute production, compliance or outcome validation.*
+*Most earlier projects reviewed 9 November 2026; Sunshine Dental Site documentation reviewed 6 December 2026. Source review does not constitute production, compliance or outcome validation.*

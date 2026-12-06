@@ -1,0 +1,34 @@
+name: Showcase inclusion policy
+
+on:
+  pull_request:
+    paths:
+      - "README.md"
+      - "PROJECT_INVENTORY.md"
+      - "SHOWCASE_PROJECTS.yml"
+      - "AGENTS.md"
+      - "*/README.md"
+      - "scripts/validate_showcase.py"
+      - ".github/workflows/showcase-policy.yml"
+  push:
+    branches: [master]
+    paths:
+      - "README.md"
+      - "PROJECT_INVENTORY.md"
+      - "SHOWCASE_PROJECTS.yml"
+      - "AGENTS.md"
+      - "*/README.md"
+      - "scripts/validate_showcase.py"
+      - ".github/workflows/showcase-policy.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Check approved-project links and statistics
+        run: python3 scripts/validate_showcase.py

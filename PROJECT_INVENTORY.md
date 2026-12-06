@@ -1,8 +1,8 @@
-# Complete Technical Project Inventory
+# Selected Technical Project Inventory
 
-This is the complete technical inventory accompanying the [curated healthcare systems portfolio](README.md). It documents software projects maintained by [@bewayo2](https://github.com/bewayo2) across healthcare, institutional knowledge, research and other fields. Inclusion is not evidence of clinical validation, production deployment, regulatory certification, or exclusive authorship of upstream open-source code.
+This is the selected technical inventory accompanying the [curated healthcare systems portfolio](README.md). It documents repositories explicitly approved for inclusion across healthcare, institutional knowledge, research and other fields. New projects are excluded by default until approved. The [public allowlist](SHOWCASE_PROJECTS.yml) governs inclusion. Inclusion is not evidence of clinical validation, production deployment, regulatory certification, or exclusive authorship of upstream open-source code.
 
-**Inventory and repository visibility verified:** 14 November 2026. Most project descriptions were last reviewed on 9 November 2026; IRMA's repository and audit were reviewed on 14 November 2026. Project labels distinguish application code, prototypes, adaptations and placeholders. Private repository links require authorized access.
+**Approved portfolio and current visibility checked:** 6 December 2026. Most earlier project descriptions were last reviewed 9 November 2026; IRMA's documentation was reviewed 14 November 2026 and Sunshine Dental's on 6 December 2026. Project labels distinguish application code, prototypes, adaptations and placeholders. Private repository links require authorized access.
 
 ---
 
@@ -11,9 +11,9 @@ This is the complete technical inventory accompanying the [curated healthcare sy
 | # | Category | Projects |
 |---|----------|----------|
 | 1 | [Healthcare AI](#-healthcare-ai) | WoundCareAI, ScanAuditor, BHS Virtual Health Assistant, Sepsis Predictor, BHS Discharge Summary Generator, MediScripts (placeholder) |
-| 2 | [Healthcare Operations](#healthcare-operations) | IRMA, RoomManager, Scan Progress Tracker, SJH Equipment Commissioning, SJH Swimlane Generator, AI OCR Sorter, SentinelQG, SJH Org Chart (two repositories), Inventory Matching (empty) |
+| 2 | [Healthcare Operations](#healthcare-operations) | Sunshine Dental Booking, IRMA, RoomManager, Scan Progress Tracker, SJH Equipment Commissioning, SJH Swimlane Generator, AI OCR Sorter, SentinelQG, SJH Org Chart (two repositories), Inventory Matching (empty) |
 | 3 | [AI Productivity Tools](#-ai-productivity-tools) | MasterLister, Strategic Blueprint GPTs, AI Hiring Tool, arvohire, ContactBuilder, Audio Transcription, Ref Extractor, BrainKick, Utility Projects, BHS Knowledge Base Sync, Paradyme Aide |
-| 4 | [Marketing & Content](#-marketing--content) | Media Content Generator, Video Editing, SJH Mockup Builder, Shorts Generator, Keyword Generator, WordPress Manager, Training Mindmaps, Articles & Blogs, BHS Writer, SJH Content & Brand Creator |
+| 4 | [Marketing & Content](#marketing--content) | Sunshine Dental Site, Media Content Generator, Video Editing, SJH Mockup Builder, Shorts Generator, Keyword Generator, WordPress Manager, Training Mindmaps, Articles & Blogs, BHS Writer, SJH Content & Brand Creator |
 | 5 | [EMR & Practice Management](#-emr--practice-management) | Paradyme (OpenEMR fork), EMR Select, Local Paradyme (AgentCare MCP experiment) |
 | 6 | [Finance & Revenue Operations](#-finance--revenue-operations) | Settle, KinCFO (licensing server and demo) |
 | 7 | [Goal & Project Management](#-goal--project-management) | PG Annie, Personal Planner |
@@ -78,6 +78,15 @@ Contains a clinical dataset, a saved machine-learning model, and a Streamlit das
 ## Healthcare Operations
 
 Systems for organizational knowledge, quality governance, clinical workflows, inventory, equipment, and process documentation.
+
+### [Sunshine Dental Booking](https://github.com/bewayo2/SunshineDentalBooking) `PHP` `Private`
+> Dental appointment-booking and practice workflow project, adapted from the open-source Easy!Appointments platform.
+
+The repository contains an Easy!Appointments-derived PHP application and project-specific requirements, code and documentation for patient identity verification, guardian and family bookings, staff permissions, appointment management, consent, notifications and dental recalls. Its integrated local acceptance documentation records passing sandbox tests with fictional data. These are not proof of live production deployment, real email-provider acceptance, clinical compliance or full operational readiness.
+
+**Stack:** PHP · MySQL · JavaScript · Easy!Appointments (upstream project) · Isolated testing with Docker/Playwright
+
+---
 
 ### [IRMA: Institutional Resource Management and Assistance](https://github.com/bewayo2/IRMA) `Python / TypeScript` `Private`
 > Self-hosted institutional knowledge platform under development, initially intended for St. Jude Hospital in Saint Lucia.
@@ -270,7 +279,16 @@ Code and features from the upstream Aide project are acknowledged. No independen
 ---
 ## Marketing & Content
 
-AI tools for generating, optimising, and repurposing content at scale.
+Web, communications, AI-assisted publishing, and content tools.
+
+### [Sunshine Dental Site](https://github.com/bewayo2/SunshineDentalSite) `TypeScript` `Private`
+> Dental practice website and content-management integration under development.
+
+Astro/TypeScript frontend using WordPress REST API content and Cloudflare Pages builds. The code documents service and patient information pages, a content model, accessible navigation, search optimization, review presentation controls and links into a separately developed booking system. The repository distinguishes development fixtures from approved, live CMS content and does not establish that every page, booking integration or content update has been accepted in production.
+
+**Stack:** Astro · TypeScript · WordPress REST API · Cloudflare Pages
+
+---
 
 ### [Media Content Generator](https://github.com/bewayo2/MediaContentGenerator) `Python` `Private`
 > Source-media-to-content pipeline with review and scheduling controls.
@@ -508,15 +526,14 @@ React/MUI questionnaire covering information-security management topics, with as
 
 | Metric | Count |
 |--------|-------|
-| Accessible GitHub repositories (including this showcase repository) | 56 |
-| Public repositories | 3 |
-| Private repositories | 53 |
-| Non-showcase repositories | 55 |
+| Approved project repositories in this Showcase | 57 |
+| Approved public project repositories | 2 |
+| Approved private project repositories | 55 |
 | Known empty repositories | 4 (Brainkick, BrainkickFE, BrainKick-Reg, Inventorymatching) |
 | Other minimal placeholder | MediScripts (name-only README) |
 
-*These are repository counts, not counts of completed products. Several repositories share code, represent forks or prototypes, or belong to a single multi-repository project. The count includes [ShowcaseRepo](https://github.com/bewayo2/ShowcaseRepo), the public index itself.*
+*Counts cover only approved project repositories and exclude ShowcaseRepo itself. They do not imply 57 completed products. Some projects span several repositories, share code, or are forks or prototypes. Repositories outside the approved list are not included in the inventory or counts.*
 
 ---
 
-*Most project descriptions last reviewed 9 November 2026; repository metadata and IRMA documentation reviewed 14 November 2026. Source review does not constitute runtime testing, a compliance assessment or confirmation of deployment or outcomes.*
+*Most earlier project descriptions were last reviewed 9 November 2026; IRMA documentation was reviewed 14 November 2026 and Sunshine Dental documentation 6 December 2026. Approved repository visibility and portfolio totals checked 6 December 2026. Source review does not constitute comprehensive runtime testing, a compliance assessment or confirmation of deployment or outcomes.*

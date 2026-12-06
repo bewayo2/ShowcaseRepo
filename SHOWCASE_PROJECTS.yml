@@ -1,0 +1,121 @@
+# Public list of projects approved for inclusion in the Showcase.
+# Absence means not approved. Do not add new repositories without owner approval.
+# This file must not name repositories that are not approved for display.
+schema_version: 1
+repository_owner: bewayo2
+last_reviewed: "2026-12-06"
+approved:
+  - name: 27Readiness
+    visibility: private
+  - name: AcademicWriting
+    visibility: private
+  - name: AIhiringtool
+    visibility: private
+  - name: AIOCRSorter
+    visibility: private
+  - name: ArticlesandBlogs
+    visibility: private
+  - name: arvohire
+    visibility: private
+  - name: audiotransriptionapp
+    visibility: private
+  - name: AUROCdemo
+    visibility: private
+  - name: BHSDischargeSummaryGenerator
+    visibility: private
+  - name: BHSFlowMapGen
+    visibility: private
+  - name: BHSKnowledgebasesync
+    visibility: private
+  - name: BHSVirtualHealthAssistant
+    visibility: private
+  - name: BHSWriter
+    visibility: private
+  - name: Brainkick
+    visibility: private
+  - name: Brainkick-BE
+    visibility: private
+  - name: BrainKick-Live
+    visibility: private
+  - name: BrainKick-Reg
+    visibility: private
+  - name: BrainkickFE
+    visibility: private
+  - name: ContactBuilder
+    visibility: private
+  - name: Data-Analysis
+    visibility: private
+  - name: EMRSelect
+    visibility: private
+  - name: Inventorymatching
+    visibility: private
+  - name: IRMA
+    visibility: private
+  - name: KeyWordGenerator
+    visibility: private
+  - name: KinCFO
+    visibility: private
+  - name: Localparadyme
+    visibility: private
+  - name: masterlister
+    visibility: private
+  - name: MediaContentGenerator
+    visibility: private
+  - name: MediScripts
+    visibility: private
+  - name: Paradyme
+    visibility: public
+  - name: Paradyme-aide
+    visibility: public
+  - name: PersonalPlanner
+    visibility: private
+  - name: PG-Annie
+    visibility: private
+  - name: PGAnnie
+    visibility: private
+  - name: RefExtractor
+    visibility: private
+  - name: RoomManager
+    visibility: private
+  - name: scanauditor
+    visibility: private
+  - name: ScanProgressTracker
+    visibility: private
+  - name: SciWrap
+    visibility: private
+  - name: SentinelQG
+    visibility: private
+  - name: Sepsispredictor
+    visibility: private
+  - name: SettleApp
+    visibility: private
+  - name: Shortsgenerator
+    visibility: private
+  - name: SJH-Content-Brand-Creator
+    visibility: private
+  - name: sjh-org-chart
+    visibility: private
+  - name: SJHEquipmentCommissioning
+    visibility: private
+  - name: SJHMockupBuilder
+    visibility: private
+  - name: SJHOrgchart
+    visibility: private
+  - name: SJHSwimlaneGenerator
+    visibility: private
+  - name: StrategicBlueprintGPTs
+    visibility: private
+  - name: SunshineDentalBooking
+    visibility: private
+  - name: SunshineDentalSite
+    visibility: private
+  - name: Trainingmindmaps
+    visibility: private
+  - name: Utilityprojects
+    visibility: private
+  - name: VideoEditing
+    visibility: private
+  - name: wordpressmanager
+    visibility: private
+  - name: WoundCareAI
+    visibility: private

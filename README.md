@@ -1,12 +1,12 @@
 # Healthcare Systems and Applied Technology
 
-**A curated portfolio of healthcare systems work, supported by a [complete technical project inventory](PROJECT_INVENTORY.md).**
+**A curated portfolio of healthcare systems work, supported by a [selected technical project inventory](PROJECT_INVENTORY.md).**
 
 My work examines healthcare organizations as interconnected systems. Performance depends on how people, roles, workflows, information, governance and technology fit together. This selection highlights projects that explore those connections through operational systems, institutional knowledge tools and applied AI.
 
 Maintained by [@bewayo2](https://github.com/bewayo2). Projects include applications, experiments, prototypes and open-source adaptations at different stages of development. The descriptions distinguish documented code from plans and verified outcomes.
 
-**Navigate:** [Featured work](#featured-healthcare-systems-work) · [Complete inventory](PROJECT_INVENTORY.md) · [Technical categories](#technical-categories) · [Evidence and limitations](#evidence-and-limitations)
+**Navigate:** [Featured work](#featured-healthcare-systems-work) · [Selected inventory](PROJECT_INVENTORY.md) · [Technical categories](#technical-categories) · [Evidence and limitations](#evidence-and-limitations)
 
 ---
 
@@ -32,6 +32,14 @@ Selected for their relevance to how healthcare organizations manage information,
 - **Organizational connection:** Curation and control of information before it is used for AI-supported work. Runtime reliability and institutional use are not independently verified.
 
 ### Healthcare operations and readiness
+
+#### Sunshine Dental: Practice website and appointment booking
+**[Website repository](https://github.com/bewayo2/SunshineDentalSite) · [Booking repository](https://github.com/bewayo2/SunshineDentalBooking) · Both private; development and release acceptance are separate**
+
+- **Problem:** A dental practice needs accessible service information and a dependable path from appointment requests to staff coordination and patient communication.
+- **Approach:** An Astro/TypeScript website with WordPress-managed content and Cloudflare Pages builds, alongside a booking system adapted from the open-source Easy!Appointments platform. The booking work documents family appointments, patient identity and guardian authorization, staff access, reminders and appointment management.
+- **Organizational connection:** Patient access, reception workflows, consent, information quality and how a clinical service coordinates bookings across people and systems.
+- **Evidence:** The booking repository records passing integrated tests in an isolated environment, including test email delivery and fictional data. Those results do **not** establish production acceptance, live patient deployment or institutional compliance. The website documentation also distinguishes preview and live content/deployment checks. Upstream Easy!Appointments functionality is attributed to its original project.
 
 #### [ScanAuditor](PROJECT_INVENTORY.md#scanauditor)
 **[Repository](https://github.com/bewayo2/scanauditor): Private · Desktop application code**
@@ -80,7 +88,7 @@ Additional research and evaluation projects include [AUROC Demo](PROJECT_INVENTO
 
 ## Technical categories
 
-The complete inventory retains every repository, including work outside healthcare. It also distinguishes forks, experiments, partial implementations and placeholders.
+The selected inventory retains the previously approved projects and includes approved work outside healthcare. It distinguishes forks, experiments, partial implementations and placeholders. New repositories are not added automatically.
 
 | Area | Category details |
 |---|---|
@@ -94,14 +102,14 @@ The complete inventory retains every repository, including work outside healthca
 | Communication and publishing tools | [Marketing and Content](marketing-content/README.md) |
 | Planning tools | [Goal and Project Management](goal-management/README.md) |
 
-**[Complete technical inventory: all 55 non-showcase repositories](PROJECT_INVENTORY.md)**
+**[Selected technical project inventory: 57 approved repositories](PROJECT_INVENTORY.md)**
 
 ## Evidence and limitations
 
-- **Inventory verified 14 November 2026:** 56 repositories including ShowcaseRepo, of which **3 are public** and **53 are private**.
+- **Approved portfolio inventory, checked 6 December 2026:** 57 project repositories, **2 public** and **55 private**. Counts exclude this portfolio index. Unapproved GitHub repositories are not listed or counted.
 - **Private repositories:** GitHub pages require permission. Their public portfolio descriptions are summaries, not an opportunity for independent inspection of private code.
 - **Project status:** Repository code and documentation are separate from runtime testing, operational acceptance, regulatory approval and clinical validation.
 - **Attribution:** Open-source forks and adaptations are labelled and upstream features are not represented as original work.
 - **Institutional context:** Describing a hospital-related tool does not establish institutional authorization, adoption or deployment.
 
-Most project descriptions were last reviewed 9 November 2026. Repository visibility and IRMA's documentation were reviewed 14 November 2026. See the [complete technical inventory](PROJECT_INVENTORY.md) for project-level notes and qualifications.
+Most earlier project summaries were reviewed 9 November 2026; repository visibility and IRMA documentation were reviewed 14 November 2026. The Sunshine Dental entries and approved-portfolio counts were reviewed 6 December 2026. See the [selected technical inventory](PROJECT_INVENTORY.md) for project-level evidence and qualifications.
